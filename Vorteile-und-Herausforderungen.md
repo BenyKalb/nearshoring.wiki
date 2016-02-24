@@ -1,8 +1,8 @@
 # Vorteile und Herausforderungen bei Nearshoring
 
-![Nearshoring](http://outsourcemag.com/wp-content/uploads/2014/06/ISG-Jun-2014-1.jpg)
-
 Offshoring gehört der Vergangenheit an und wird von vielen großen Unternehmen überhaupt nicht mehr praktiziert. Auch wenn die Lohnstückkosten zum Beispiel in China und Indien weitaus günstiger als in direkten Nachbarländern sind, gewinnt Nearshoring, die **Nahverlagerung der Produktion**, immer mehr an Bedeutung. Die Verlagerung der Produktionsstätten in vorwiegend [osteuropäische Länder](http://de.slideshare.net/InterVenture) bringt [Vorteile Nearshoring](http://www.interventure.info/blog/vorteile-und-herausforderungen-des-nearshoring/), da sich zum Beispiel die Zeitzonen und auch die kulturellen oder sprachlichen Aspekte nicht groß unterscheiden.
+
+![Nearshoring](http://outsourcemag.com/wp-content/uploads/2014/06/ISG-Jun-2014-1.jpg)
 
 ## Nearshoring als Alternative zu Produktionen in Fernost
 
